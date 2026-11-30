@@ -1,8 +1,23 @@
 <img src="assets/banner.png" alt="Stefano van Tongeren, SOC and detection engineering" width="100%">
 
-Associate degree Cyber Security at the Hogeschool van Amsterdam (2025-2027), with a special interest in security for crypto exchanges. With a team of three HvA students I won **1st place at Splunk Boss of the SOC (BOTS) v10** (Cisco Amsterdam, November 2026), which earned us an invite to the EMEA BOTS in March 2027.
+Associate degree Cyber Security at the Hogeschool van Amsterdam (2025-2027), with a special interest in security for crypto exchanges. With a team of three HvA students I won **1st place at Splunk Boss of the SOC (BOTS) v10** (Cisco Amsterdam, November 2026), which earned us an invite to the EMEA BOTS in March 2027. At our first hackathon, Lenny Bos and I finished in the **top 10 of about 70 teams at the Mollie x OpenAI hackathon** (Launch Day, Paris, November 2026).
 
 **Looking for:** an internship (February to July 2027) or junior role in SOC, detection engineering or crypto security, in the Netherlands or remote.
+
+## Writing
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://stongeren.github.io/writeups/launch-day/"><img src="assets/launch-day.jpg" alt="Lenny, host Boris and Stefano on stage at Launch Day" width="100%"></a>
+<b>Top 10 at the Mollie x OpenAI hackathon</b> · 250 signed up, about 100 came, so we built Proof: a no-show deposit on Mollie. <a href="https://stongeren.github.io/writeups/launch-day/">Read the story</a>.
+</td>
+<td width="50%" valign="top">
+<a href="https://stongeren.github.io/writeups/ansem-drain/"><img src="assets/ansem-trace.jpg" alt="Map of the Ansem wallet drain across four chains" width="100%"></a>
+<b>Ansem's drained $2.57M, traced</b> · An onchain investigation across Solana, Arbitrum, Bitcoin and Ethereum, every transfer linked. <a href="https://stongeren.github.io/writeups/ansem-drain/">Read the trace</a>.
+</td>
+</tr>
+</table>
 
 ## Featured work
 
